@@ -51,3 +51,4 @@ schema:
   log_queries: bool
   cache_size: int
 startup: system
+supervisor_api_tcp: false
